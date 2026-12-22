@@ -1,93 +1,93 @@
 category,term,contexts,weight
 preposition,a,acceso|dirigido|orientado|referencia|asociado,1.0
-preposition,ante,problema|desafio|situacion|cambio,1.0
-preposition,bajo,criterio|perspectiva|condicion|enfoque,1.0
-preposition,con,relacion|colaboracion|participacion|junto,1.0
-preposition,contra,sesgo|plagio|restriccion|limitacion,1.0
-preposition,de,gestion|analisis|estudio|evaluacion|preservacion|recuperacion,1.0
+preposition,ante,problema|desafío|situación|cambio,1.0
+preposition,bajo,criterio|perspectiva|condición|enfoque,1.0
+preposition,con,relación|colaboración|participación|junto,1.0
+preposition,contra,sesgo|plagio|restricción|limitación,1.0
+preposition,de,gestión|análisis|estudio|evaluación|preservación|recuperación,1.0
 preposition,desde,perspectiva|enfoque|origen|acceso,1.0
-preposition,durante,proceso|periodo|investigacion|implementacion,1.0
-preposition,en,repositorio|archivo|catalogo|contexto|relacion|investigacion,1.0
-preposition,entre,colaboracion|relacion|comparacion|instituciones|autores,1.0
-preposition,hacia,desarrollo|transformacion|acceso|modelo,1.0
-preposition,hasta,fecha|momento|limite|actualidad,1.0
-preposition,mediante,tecnologia|herramienta|metodologia|proceso|sistema,1.0
-preposition,para,acceso|consulta|recuperacion|preservacion|analisis,1.0
+preposition,durante,proceso|período|investigación|implementación,1.0
+preposition,en,repositorio|archivo|catálogo|contexto|relación|investigación,1.0
+preposition,entre,colaboración|relación|comparación|instituciones|autores,1.0
+preposition,hacia,desarrollo|transformación|acceso|modelo,1.0
+preposition,hasta,fecha|momento|límite|actualidad,1.0
+preposition,mediante,tecnología|herramienta|metodología|proceso|sistema,1.0
+preposition,para,acceso|consulta|recuperación|preservación|análisis,1.0
 preposition,por,medio|parte|motivo|causa|autor,1.0
-preposition,segun,criterio|estudio|investigacion|norma|autor,1.0
+preposition,según,criterio|estudio|investigación|norma|autor,1.0
 preposition,sin,perjuicio|necesidad|perder|embargo,1.0
-preposition,sobre,tema|materia|analisis|documentacion|bibliometria,1.0
-preposition,tras,proceso|implementacion|analisis|revision,1.0
-preposition,via,plataforma|digital|sistema|web,1.0
-preposition,a traves de,acceso|recuperacion|plataforma|herramienta,1.0
-preposition,en torno a,debate|tema|discusion|investigacion,1.0
-connector,ademas,adicion|argumento|resultado|hallazgo,1.8
-connector,asimismo,adicion|resultado|hallazgo|parrafo,1.8
-connector,tambien,adicion|idea|recurso|metodo,1.1
-connector,de igual manera,adicion|comparacion|metodo,1.2
-connector,del mismo modo,comparacion|similitud|adicion,1.2
-connector,por añadidura,adicion|argumento,0.9
-connector,incluso,enfasis|ejemplo|adicion,1.0
-connector,en primer lugar,enumeracion|estructura|objetivo,1.4
-connector,en segundo lugar,enumeracion|estructura|objetivo,1.2
-connector,finalmente,cierre|conclusion|enumeracion,1.5
-connector,por ultimo,cierre|conclusion|enumeracion,1.3
-connector,a continuacion,secuencia|procedimiento|metodo,1.2
+preposition,sobre,tema|materia|análisis|documentación|bibliometría,1.0
+preposition,tras,proceso|implementación|análisis|revisión,1.0
+preposition,vía,plataforma|digital|sistema|web,1.0
+preposition,a través de,acceso|recuperación|plataforma|herramienta,1.0
+preposition,en torno a,debate|tema|discusión|investigación,1.0
+connector,además,adición|argumento|resultado|hallazgo,1.8
+connector,asimismo,adición|resultado|hallazgo|párrafo,1.8
+connector,también,adición|idea|recurso|método,1.1
+connector,de igual manera,adición|comparación|método,1.2
+connector,del mismo modo,comparación|similitud|adición,1.2
+connector,por añadidura,adición|argumento,0.9
+connector,incluso,énfasis|ejemplo|adición,1.0
+connector,en primer lugar,enumeración|estructura|objetivo,1.4
+connector,en segundo lugar,enumeración|estructura|objetivo,1.2
+connector,finalmente,cierre|conclusión|enumeración,1.5
+connector,por último,cierre|conclusión|enumeración,1.3
+connector,a continuación,secuencia|procedimiento|método,1.2
 connector,posteriormente,tiempo|proceso|etapa,1.1
 connector,por otra parte,contraste|argumento|perspectiva,1.6
-connector,en cambio,contraste|comparacion|diferencia,1.2
-connector,sin embargo,contraste|limitacion|resultado,1.8
-connector,no obstante,contraste|limitacion|resultado,1.6
-connector,por el contrario,contraste|comparacion|diferencia,1.2
-connector,a pesar de ello,limitacion|contraste|resultado,1.2
-connector,aunque,contraste|limitacion|matiz,1.2
-connector,mientras que,comparacion|contraste|diferencia,1.0
-connector,por un lado,comparacion|argumento|perspectiva,1.2
-connector,por otro lado,comparacion|argumento|perspectiva,1.2
+connector,en cambio,contraste|comparación|diferencia,1.2
+connector,sin embargo,contraste|limitación|resultado,1.8
+connector,no obstante,contraste|limitación|resultado,1.6
+connector,por el contrario,contraste|comparación|diferencia,1.2
+connector,a pesar de ello,limitación|contraste|resultado,1.2
+connector,aunque,contraste|limitación|matiz,1.2
+connector,mientras que,comparación|contraste|diferencia,1.0
+connector,por un lado,comparación|argumento|perspectiva,1.2
+connector,por otro lado,comparación|argumento|perspectiva,1.2
 connector,debido a,causa|factor|motivo,1.3
-connector,puesto que,causa|explicacion|justificacion,1.2
-connector,dado que,causa|explicacion|justificacion,1.2
-connector,ya que,causa|explicacion|justificacion,1.1
+connector,puesto que,causa|explicación|justificación,1.2
+connector,dado que,causa|explicación|justificación,1.2
+connector,ya que,causa|explicación|justificación,1.1
 connector,a causa de,causa|factor|motivo,1.0
 connector,como consecuencia de,consecuencia|resultado|efecto,1.2
-connector,por esta razon,consecuencia|argumento|resultado,1.4
-connector,por lo tanto,conclusion|resultado|consecuencia,1.8
-connector,por tanto,conclusion|resultado|consecuencia,1.6
-connector,por consiguiente,conclusion|resultado|consecuencia,1.8
+connector,por esta razón,consecuencia|argumento|resultado,1.4
+connector,por lo tanto,conclusión|resultado|consecuencia,1.8
+connector,por tanto,conclusión|resultado|consecuencia,1.6
+connector,por consiguiente,conclusión|resultado|consecuencia,1.8
 connector,en consecuencia,resultado|consecuencia|hallazgo,1.8
-connector,de ahi que,consecuencia|resultado|implicacion,1.1
-connector,por ende,conclusion|resultado|consecuencia,1.3
-connector,por ejemplo,ejemplo|ilustracion|caso,1.5
-connector,en particular,especificacion|ejemplo|detalle,1.2
-connector,especificamente,detalle|precision|indicador,1.2
-connector,en concreto,detalle|precision|ejemplo,1.1
-connector,tal como,ejemplo|referencia|comparacion,1.2
-connector,en otras palabras,explicacion|reformulacion|definicion,1.2
-connector,es decir,explicacion|definicion|reformulacion,1.4
-connector,esto es,explicacion|definicion|precision,1.0
-connector,en efecto,confirmacion|resultado|evidencia,1.1
+connector,de ahí que,consecuencia|resultado|implicación,1.1
+connector,por ende,conclusión|resultado|consecuencia,1.3
+connector,por ejemplo,ejemplo|ilustración|caso,1.5
+connector,en particular,especificación|ejemplo|detalle,1.2
+connector,específicamente,detalle|precisión|indicador,1.2
+connector,en concreto,detalle|precisión|ejemplo,1.1
+connector,tal como,ejemplo|referencia|comparación,1.2
+connector,en otras palabras,explicación|reformulación|definición,1.2
+connector,es decir,explicación|definición|reformulación,1.4
+connector,esto es,explicación|definición|precisión,1.0
+connector,en efecto,confirmación|resultado|evidencia,1.1
 connector,de hecho,evidencia|argumento|resultado,1.2
-connector,en sintesis,resumen|cierre|conclusion,1.4
-connector,en resumen,resumen|cierre|conclusion,1.4
-connector,en conclusion,cierre|conclusion|resultado,1.5
-connector,en definitiva,cierre|conclusion|sintesis,1.3
-connector,en este sentido,argumento|investigacion|analisis,1.6
-connector,con respecto a,tema|referencia|analisis,1.2
-connector,en relacion con,tema|relacion|comparacion,1.3
+connector,en síntesis,resumen|cierre|conclusión,1.4
+connector,en resumen,resumen|cierre|conclusión,1.4
+connector,en conclusión,cierre|conclusión|resultado,1.5
+connector,en definitiva,cierre|conclusión|síntesis,1.3
+connector,en este sentido,argumento|investigación|análisis,1.6
+connector,con respecto a,tema|referencia|análisis,1.2
+connector,en relación con,tema|relación|comparación,1.3
 connector,en cuanto a,tema|referencia|apartado,1.2
 connector,por lo que respecta a,tema|referencia|apartado,0.9
-connector,con el proposito de,objetivo|finalidad|metodo,1.2
-connector,a fin de,objetivo|finalidad|metodo,1.2
-connector,para ello,objetivo|procedimiento|metodo,1.2
-connector,de esta manera,procedimiento|resultado|metodo,1.2
-connector,por otra parte,investigacion|resultados|autores,1.2
-keyword,bibliometria,produccion cientifica|publicaciones|citas|productividad|autoria,2.0
-keyword,cienciometria,indicadores|investigacion|produccion cientifica|evaluacion,2.0
-keyword,altmetria,redes sociales|mencion|impacto|visibilidad|articulos,2.0
-keyword,factor de impacto,revista|citas|publicacion|indicador|jcr,1.8
-keyword,repositorio institucional,repositorio|universidad|deposito|acceso abierto,1.8
-keyword,metadatos,catalogo|descripcion|registro|recuperacion|documento,1.8
-keyword,alfabetizacion informacional,usuarios|competencias|formacion|busqueda|ensenanza,1.8
-keyword,recuperacion de informacion,busqueda|consulta|catalogo|sistema|documental,1.8
-keyword,gestion documental,archivo|expediente|documento|organizacion|institucion,1.8
-keyword,preservacion digital,archivo|digital|conservacion|repositorio|memoria,1.8
+connector,con el propósito de,objetivo|finalidad|método,1.2
+connector,a fin de,objetivo|finalidad|método,1.2
+connector,para ello,objetivo|procedimiento|método,1.2
+connector,de esta manera,procedimiento|resultado|método,1.2
+connector,por otra parte,investigación|resultados|autores,1.2
+keyword,bibliometría,producción científica|publicaciones|citas|productividad|autoría,2.0
+keyword,cienciometría,indicadores|investigación|producción científica|evaluación,2.0
+keyword,altmetría,redes sociales|mención|impacto|visibilidad|artículos,2.0
+keyword,factor de impacto,revista|citas|publicación|indicador|jcr,1.8
+keyword,repositorio institucional,repositorio|universidad|depósito|acceso abierto,1.8
+keyword,metadatos,catálogo|descripción|registro|recuperación|documento,1.8
+keyword,alfabetización informacional,usuarios|competencias|formación|búsqueda|enseñanza,1.8
+keyword,recuperación de información,búsqueda|consulta|catálogo|sistema|documental,1.8
+keyword,gestión documental,archivo|expediente|documento|organización|institución,1.8
+keyword,preservación digital,archivo|digital|conservación|repositorio|memoria,1.8
