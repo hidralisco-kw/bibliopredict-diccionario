@@ -1,93 +1,272 @@
-category,term,contexts,weight
-preposition,a,acceso|dirigido|orientado|referencia|asociado,1.0
-preposition,ante,problema|desafío|situación|cambio,1.0
-preposition,bajo,criterio|perspectiva|condición|enfoque,1.0
-preposition,con,relación|colaboración|participación|junto,1.0
-preposition,contra,sesgo|plagio|restricción|limitación,1.0
-preposition,de,gestión|análisis|estudio|evaluación|preservación|recuperación,1.0
-preposition,desde,perspectiva|enfoque|origen|acceso,1.0
-preposition,durante,proceso|período|investigación|implementación,1.0
-preposition,en,repositorio|archivo|catálogo|contexto|relación|investigación,1.0
-preposition,entre,colaboración|relación|comparación|instituciones|autores,1.0
-preposition,hacia,desarrollo|transformación|acceso|modelo,1.0
-preposition,hasta,fecha|momento|límite|actualidad,1.0
-preposition,mediante,tecnología|herramienta|metodología|proceso|sistema,1.0
-preposition,para,acceso|consulta|recuperación|preservación|análisis,1.0
-preposition,por,medio|parte|motivo|causa|autor,1.0
-preposition,según,criterio|estudio|investigación|norma|autor,1.0
-preposition,sin,perjuicio|necesidad|perder|embargo,1.0
-preposition,sobre,tema|materia|análisis|documentación|bibliometría,1.0
-preposition,tras,proceso|implementación|análisis|revisión,1.0
-preposition,vía,plataforma|digital|sistema|web,1.0
-preposition,a través de,acceso|recuperación|plataforma|herramienta,1.0
-preposition,en torno a,debate|tema|discusión|investigación,1.0
-connector,además,adición|argumento|resultado|hallazgo,1.8
-connector,asimismo,adición|resultado|hallazgo|párrafo,1.8
-connector,también,adición|idea|recurso|método,1.1
-connector,de igual manera,adición|comparación|método,1.2
-connector,del mismo modo,comparación|similitud|adición,1.2
-connector,por añadidura,adición|argumento,0.9
-connector,incluso,énfasis|ejemplo|adición,1.0
-connector,en primer lugar,enumeración|estructura|objetivo,1.4
-connector,en segundo lugar,enumeración|estructura|objetivo,1.2
-connector,finalmente,cierre|conclusión|enumeración,1.5
-connector,por último,cierre|conclusión|enumeración,1.3
-connector,a continuación,secuencia|procedimiento|método,1.2
-connector,posteriormente,tiempo|proceso|etapa,1.1
-connector,por otra parte,contraste|argumento|perspectiva,1.6
-connector,en cambio,contraste|comparación|diferencia,1.2
-connector,sin embargo,contraste|limitación|resultado,1.8
-connector,no obstante,contraste|limitación|resultado,1.6
-connector,por el contrario,contraste|comparación|diferencia,1.2
-connector,a pesar de ello,limitación|contraste|resultado,1.2
-connector,aunque,contraste|limitación|matiz,1.2
-connector,mientras que,comparación|contraste|diferencia,1.0
-connector,por un lado,comparación|argumento|perspectiva,1.2
-connector,por otro lado,comparación|argumento|perspectiva,1.2
-connector,debido a,causa|factor|motivo,1.3
-connector,puesto que,causa|explicación|justificación,1.2
-connector,dado que,causa|explicación|justificación,1.2
-connector,ya que,causa|explicación|justificación,1.1
-connector,a causa de,causa|factor|motivo,1.0
-connector,como consecuencia de,consecuencia|resultado|efecto,1.2
-connector,por esta razón,consecuencia|argumento|resultado,1.4
-connector,por lo tanto,conclusión|resultado|consecuencia,1.8
-connector,por tanto,conclusión|resultado|consecuencia,1.6
-connector,por consiguiente,conclusión|resultado|consecuencia,1.8
-connector,en consecuencia,resultado|consecuencia|hallazgo,1.8
-connector,de ahí que,consecuencia|resultado|implicación,1.1
-connector,por ende,conclusión|resultado|consecuencia,1.3
-connector,por ejemplo,ejemplo|ilustración|caso,1.5
-connector,en particular,especificación|ejemplo|detalle,1.2
-connector,específicamente,detalle|precisión|indicador,1.2
-connector,en concreto,detalle|precisión|ejemplo,1.1
-connector,tal como,ejemplo|referencia|comparación,1.2
-connector,en otras palabras,explicación|reformulación|definición,1.2
-connector,es decir,explicación|definición|reformulación,1.4
-connector,esto es,explicación|definición|precisión,1.0
-connector,en efecto,confirmación|resultado|evidencia,1.1
-connector,de hecho,evidencia|argumento|resultado,1.2
-connector,en síntesis,resumen|cierre|conclusión,1.4
-connector,en resumen,resumen|cierre|conclusión,1.4
-connector,en conclusión,cierre|conclusión|resultado,1.5
-connector,en definitiva,cierre|conclusión|síntesis,1.3
-connector,en este sentido,argumento|investigación|análisis,1.6
-connector,con respecto a,tema|referencia|análisis,1.2
-connector,en relación con,tema|relación|comparación,1.3
-connector,en cuanto a,tema|referencia|apartado,1.2
-connector,por lo que respecta a,tema|referencia|apartado,0.9
-connector,con el propósito de,objetivo|finalidad|método,1.2
-connector,a fin de,objetivo|finalidad|método,1.2
-connector,para ello,objetivo|procedimiento|método,1.2
-connector,de esta manera,procedimiento|resultado|método,1.2
-connector,por otra parte,investigación|resultados|autores,1.2
-keyword,bibliometría,producción científica|publicaciones|citas|productividad|autoría,2.0
-keyword,cienciometría,indicadores|investigación|producción científica|evaluación,2.0
-keyword,altmetría,redes sociales|mención|impacto|visibilidad|artículos,2.0
-keyword,factor de impacto,revista|citas|publicación|indicador|jcr,1.8
-keyword,repositorio institucional,repositorio|universidad|depósito|acceso abierto,1.8
-keyword,metadatos,catálogo|descripción|registro|recuperación|documento,1.8
-keyword,alfabetización informacional,usuarios|competencias|formación|búsqueda|enseñanza,1.8
-keyword,recuperación de información,búsqueda|consulta|catálogo|sistema|documental,1.8
-keyword,gestión documental,archivo|expediente|documento|organización|institución,1.8
-keyword,preservación digital,archivo|digital|conservación|repositorio|memoria,1.8
+category,term,contexts,weight,family
+preposition,a,acceso|dirigido|orientado|referencia|asociado,1.0,Nexos preposicionales
+preposition,ante,problema|desafío|situación|cambio,1.0,Nexos preposicionales
+preposition,bajo,criterio|perspectiva|condición|enfoque,1.0,Nexos preposicionales
+preposition,con,relación|colaboración|participación|junto,1.0,Nexos preposicionales
+preposition,contra,sesgo|plagio|restricción|limitación,1.0,Nexos preposicionales
+preposition,de,gestión|análisis|estudio|evaluación|preservación|recuperación,1.0,Nexos preposicionales
+preposition,desde,perspectiva|enfoque|origen|acceso,1.0,Nexos preposicionales
+preposition,durante,proceso|período|investigación|implementación,1.0,Nexos preposicionales
+preposition,en,repositorio|archivo|catálogo|contexto|relación|investigación,1.0,Nexos preposicionales
+preposition,entre,colaboración|relación|comparación|instituciones|autores,1.0,Nexos preposicionales
+preposition,hacia,desarrollo|transformación|acceso|modelo,1.0,Nexos preposicionales
+preposition,hasta,fecha|momento|límite|actualidad,1.0,Nexos preposicionales
+preposition,mediante,tecnología|herramienta|metodología|proceso|sistema,1.0,Nexos preposicionales
+preposition,para,acceso|consulta|recuperación|preservación|análisis,1.0,Nexos preposicionales
+preposition,por,medio|parte|motivo|causa|autor,1.0,Nexos preposicionales
+preposition,según,criterio|estudio|investigación|norma|autor,1.0,Nexos preposicionales
+preposition,sin,perjuicio|necesidad|perder|embargo,1.0,Nexos preposicionales
+preposition,sobre,tema|materia|análisis|documentación|bibliometría,1.0,Nexos preposicionales
+preposition,tras,proceso|implementación|análisis|revisión,1.0,Nexos preposicionales
+preposition,vía,plataforma|digital|sistema|web,1.0,Nexos preposicionales
+preposition,a través de,acceso|recuperación|plataforma|herramienta,1.0,Nexos preposicionales
+preposition,en torno a,debate|tema|discusión|investigación,1.0,Nexos preposicionales
+connector,además,adición|argumento|resultado|hallazgo,1.8,Aditivos
+connector,asimismo,adición|resultado|hallazgo|párrafo,1.8,Aditivos
+connector,también,adición|idea|recurso|método,1.1,Aditivos
+connector,de igual manera,adición|comparación|método,1.2,Aditivos
+connector,del mismo modo,comparación|similitud|adición,1.2,Aditivos
+connector,por añadidura,adición|argumento,0.9,Aditivos
+connector,incluso,énfasis|ejemplo|adición,1.0,Aditivos
+connector,en primer lugar,enumeración|estructura|objetivo,1.4,De orden o secuencia
+connector,en segundo lugar,enumeración|estructura|objetivo,1.2,De orden o secuencia
+connector,finalmente,cierre|conclusión|enumeración,1.5,De orden o secuencia
+connector,por último,cierre|conclusión|enumeración,1.3,De orden o secuencia
+connector,a continuación,secuencia|procedimiento|método,1.2,De orden o secuencia
+connector,posteriormente,tiempo|proceso|etapa,1.1,De orden o secuencia
+connector,por otra parte,contraste|argumento|perspectiva,1.6,Adversativos o contraargumentativos
+connector,en cambio,contraste|comparación|diferencia,1.2,Adversativos o contraargumentativos
+connector,sin embargo,contraste|limitación|resultado,1.8,Adversativos o contraargumentativos
+connector,no obstante,contraste|limitación|resultado,1.6,Adversativos o contraargumentativos
+connector,por el contrario,contraste|comparación|diferencia,1.2,Adversativos o contraargumentativos
+connector,a pesar de ello,limitación|contraste|resultado,1.2,Adversativos o contraargumentativos
+connector,aunque,contraste|limitación|matiz,1.2,Adversativos o contraargumentativos
+connector,mientras que,comparación|contraste|diferencia,1.0,Adversativos o contraargumentativos
+connector,por un lado,comparación|argumento|perspectiva,1.2,Adversativos o contraargumentativos
+connector,por otro lado,comparación|argumento|perspectiva,1.2,Adversativos o contraargumentativos
+connector,debido a,causa|factor|motivo,1.3,Causales
+connector,puesto que,causa|explicación|justificación,1.2,Causales
+connector,dado que,causa|explicación|justificación,1.2,Causales
+connector,ya que,causa|explicación|justificación,1.1,Causales
+connector,a causa de,causa|factor|motivo,1.0,Causales
+connector,como consecuencia de,consecuencia|resultado|efecto,1.2,Consecutivos o ilativos
+connector,por esta razón,consecuencia|argumento|resultado,1.4,Consecutivos o ilativos
+connector,por lo tanto,conclusión|resultado|consecuencia,1.8,Consecutivos o ilativos
+connector,por tanto,conclusión|resultado|consecuencia,1.6,Consecutivos o ilativos
+connector,por consiguiente,conclusión|resultado|consecuencia,1.8,Consecutivos o ilativos
+connector,en consecuencia,resultado|consecuencia|hallazgo,1.8,Consecutivos o ilativos
+connector,de ahí que,consecuencia|resultado|implicación,1.1,Consecutivos o ilativos
+connector,por ende,conclusión|resultado|consecuencia,1.3,Consecutivos o ilativos
+connector,por ejemplo,ejemplo|ilustración|caso,1.5,Explicativos o reformuladores
+connector,en particular,especificación|ejemplo|detalle,1.2,Explicativos o reformuladores
+connector,específicamente,detalle|precisión|indicador,1.2,Explicativos o reformuladores
+connector,en concreto,detalle|precisión|ejemplo,1.1,Explicativos o reformuladores
+connector,tal como,ejemplo|referencia|comparación,1.2,Explicativos o reformuladores
+connector,en otras palabras,explicación|reformulación|definición,1.2,Explicativos o reformuladores
+connector,es decir,explicación|definición|reformulación,1.4,Explicativos o reformuladores
+connector,esto es,explicación|definición|precisión,1.0,Explicativos o reformuladores
+connector,en efecto,confirmación|resultado|evidencia,1.1,Explicativos o reformuladores
+connector,de hecho,evidencia|argumento|resultado,1.2,Explicativos o reformuladores
+connector,en síntesis,resumen|cierre|conclusión,1.4,De síntesis o recapitulación
+connector,en resumen,resumen|cierre|conclusión,1.4,De síntesis o recapitulación
+connector,en conclusión,cierre|conclusión|resultado,1.5,De síntesis o recapitulación
+connector,en definitiva,cierre|conclusión|síntesis,1.3,De síntesis o recapitulación
+connector,en este sentido,argumento|investigación|análisis,1.6,"Finalidad, tiempo y espacio"
+connector,con respecto a,tema|referencia|análisis,1.2,"Finalidad, tiempo y espacio"
+connector,en relación con,tema|relación|comparación,1.3,"Finalidad, tiempo y espacio"
+connector,en cuanto a,tema|referencia|apartado,1.2,"Finalidad, tiempo y espacio"
+connector,por lo que respecta a,tema|referencia|apartado,0.9,"Finalidad, tiempo y espacio"
+connector,con el propósito de,objetivo|finalidad|método,1.2,"Finalidad, tiempo y espacio"
+connector,a fin de,objetivo|finalidad|método,1.2,"Finalidad, tiempo y espacio"
+connector,para ello,objetivo|procedimiento|método,1.2,"Finalidad, tiempo y espacio"
+connector,de esta manera,procedimiento|resultado|método,1.2,"Finalidad, tiempo y espacio"
+connector,por otra parte,investigación|resultados|autores,1.2,Adversativos o contraargumentativos
+keyword,bibliometría,producción científica|publicaciones|citas|productividad|autoría,2.0,Métricas y evaluación científica
+keyword,cienciometría,indicadores|investigación|producción científica|evaluación,2.0,Métricas y evaluación científica
+keyword,altmetría,redes sociales|mención|impacto|visibilidad|artículos,2.0,Métricas y evaluación científica
+keyword,factor de impacto,revista|citas|publicación|indicador|jcr,1.8,Métricas y evaluación científica
+keyword,repositorio institucional,repositorio|universidad|depósito|acceso abierto,1.8,Organización y acceso a la información
+keyword,metadatos,catálogo|descripción|registro|recuperación|documento,1.8,Organización y acceso a la información
+keyword,alfabetización informacional,usuarios|competencias|formación|búsqueda|enseñanza,1.8,Gestión documental y preservación
+keyword,recuperación de información,búsqueda|consulta|catálogo|sistema|documental,1.8,Organización y acceso a la información
+keyword,gestión documental,archivo|expediente|documento|organización|institución,1.8,Gestión documental y preservación
+keyword,preservación digital,archivo|digital|conservación|repositorio|memoria,1.8,Gestión documental y preservación
+connector,es más,adición|refuerzo|argumento,1.4,Aditivos
+connector,igualmente,adición|similitud|refuerzo,1.1,Aditivos
+connector,de igual modo,adición|similitud|comparación,1.2,Aditivos
+connector,además de,adición|incorporación|complemento,1.2,Aditivos
+connector,pero,contraste|objeción|corrección,1.3,Adversativos o contraargumentativos
+connector,aun así,contraste|concesión|limitación,1.3,Adversativos o contraargumentativos
+connector,ahora bien,contraste|matiz|argumento,1.2,Adversativos o contraargumentativos
+connector,con todo,concesión|contraste|limitación,1,Adversativos o contraargumentativos
+connector,en contraste,comparación|diferencia|contraste,1.1,Adversativos o contraargumentativos
+connector,porque,causa|motivo|razón,1.5,Causales
+connector,visto que,causa|justificación|motivo,1,Causales
+connector,debido a que,causa|factor|motivo,1.2,Causales
+connector,en vista de que,causa|justificación|antecedente,1,Causales
+connector,entonces,consecuencia|resultado|secuencia,1.3,Consecutivos o ilativos
+connector,así que,consecuencia|resultado|efecto,1.3,Consecutivos o ilativos
+connector,de modo que,consecuencia|resultado|efecto,1.2,Consecutivos o ilativos
+connector,por eso,consecuencia|resultado|razón,1.3,Consecutivos o ilativos
+connector,si,condición|supuesto|requisito,1.3,Condicionales
+connector,siempre que,condición|requisito|supuesto,1.2,Condicionales
+connector,en caso de que,condición|supuesto|eventualidad,1.3,Condicionales
+connector,a menos que,excepción|condición|restricción,1.1,Condicionales
+connector,con tal de que,condición|requisito|finalidad,1.1,Condicionales
+connector,salvo que,excepción|condición|restricción,1,Condicionales
+connector,a condición de que,condición|requisito|supuesto,1,Condicionales
+connector,o sea,explicación|reformulación|aclaración,1.3,Explicativos o reformuladores
+connector,a saber,precisión|enumeración|explicación,1.2,Explicativos o reformuladores
+connector,dicho de otro modo,reformulación|explicación|aclaración,1.2,Explicativos o reformuladores
+connector,vale decir,reformulación|explicación|aclaración,1,Explicativos o reformuladores
+connector,antes que nada,inicio|orden|enumeración,1.2,De orden o secuencia
+connector,luego,secuencia|tiempo|procedimiento,1.2,De orden o secuencia
+connector,después,secuencia|tiempo|etapa,1.2,De orden o secuencia
+connector,seguidamente,secuencia|orden|procedimiento,1.1,De orden o secuencia
+connector,en suma,síntesis|resumen|cierre,1.4,De síntesis o recapitulación
+connector,en pocas palabras,síntesis|resumen|reformulación,1.2,De síntesis o recapitulación
+connector,recapitulando,síntesis|resumen|cierre,1.1,De síntesis o recapitulación
+connector,para que,finalidad|objetivo|propósito,1.3,"Finalidad, tiempo y espacio"
+connector,a fin de que,finalidad|objetivo|propósito,1.2,"Finalidad, tiempo y espacio"
+connector,con el fin de,finalidad|objetivo|propósito,1.2,"Finalidad, tiempo y espacio"
+connector,mientras tanto,tiempo|simultaneidad|proceso,1.1,"Finalidad, tiempo y espacio"
+connector,al mismo tiempo,tiempo|simultaneidad|paralelo,1.2,"Finalidad, tiempo y espacio"
+connector,dentro de,espacio|ámbito|marco,1,"Finalidad, tiempo y espacio"
+connector,fuera de,espacio|límite|ámbito,0.9,"Finalidad, tiempo y espacio"
+connector,en el ámbito de,ámbito|contexto|tema,1.2,"Finalidad, tiempo y espacio"
+connector,a lo largo de,tiempo|recorrido|proceso,1.1,"Finalidad, tiempo y espacio"
+information,biblioteca pública,servicios|comunidad|lectura|acceso,1.7,Bibliotecología y servicios de información
+information,biblioteca universitaria,universidad|investigación|docencia|colecciones,1.7,Bibliotecología y servicios de información
+information,servicio de referencia,consulta|orientación|usuarios|búsqueda,1.6,Bibliotecología y servicios de información
+information,desarrollo de colecciones,selección|adquisición|colección|biblioteca,1.5,Bibliotecología y servicios de información
+information,préstamo interbibliotecario,cooperación|biblioteca|colección|documento,1.3,Bibliotecología y servicios de información
+information,formación de usuarios,capacitación|usuarios|alfabetización|biblioteca,1.5,Bibliotecología y servicios de información
+information,estudio de usuarios,necesidad|comportamiento|servicio|consulta,1.5,Bibliotecología y servicios de información
+information,satisfacción usuaria,evaluación|servicio|experiencia|usuarios,1.3,Bibliotecología y servicios de información
+information,archivo de gestión,documentos|organización|oficina|trámite,1.6,Archivística y gestión documental
+information,archivo central,transferencia|custodia|documentos|institución,1.5,Archivística y gestión documental
+information,archivo histórico,memoria|patrimonio|conservación|documentos,1.5,Archivística y gestión documental
+information,ciclo vital de los documentos,creación|trámite|archivo|disposición,1.5,Archivística y gestión documental
+information,cuadro de clasificación documental,series|organización|expediente|archivo,1.6,Archivística y gestión documental
+information,valoración documental,selección|retención|eliminación|conservación,1.5,Archivística y gestión documental
+information,expediente electrónico,trámite|digital|documento|gestión,1.5,Archivística y gestión documental
+information,gestión de documentos,archivo|organización|ciclo|institución,1.7,Archivística y gestión documental
+information,catalogación,descripción|registro|bibliográfico|norma,1.7,Organización y representación del conocimiento
+information,clasificación documental,orden|categoría|notación|organización,1.6,Organización y representación del conocimiento
+information,indización,término|descriptor|recuperación|representación,1.6,Organización y representación del conocimiento
+information,tesauro,descriptor|relación|término|vocabulario,1.5,Organización y representación del conocimiento
+information,ontología,concepto|relación|semántica|conocimiento,1.4,Organización y representación del conocimiento
+information,vocabulario controlado,descriptor|normalización|indización|término,1.6,Organización y representación del conocimiento
+information,metadatos descriptivos,descripción|recurso|registro|recuperación,1.7,Organización y representación del conocimiento
+information,punto de acceso,autor|título|encabezamiento|catálogo,1.3,Organización y representación del conocimiento
+information,estrategia de búsqueda,consulta|base de datos|término|investigación,1.7,Recuperación y búsqueda de información
+information,ecuación de búsqueda,operador|booleano|base de datos|consulta,1.7,Recuperación y búsqueda de información
+information,operador booleano,AND|OR|NOT|consulta,1.6,Recuperación y búsqueda de información
+information,búsqueda avanzada,filtro|campo|consulta|sistema,1.6,Recuperación y búsqueda de información
+information,relevancia documental,pertinencia|resultado|necesidad|consulta,1.5,Recuperación y búsqueda de información
+information,precisión y exhaustividad,recuperación|indicador|resultado|búsqueda,1.5,Recuperación y búsqueda de información
+information,recuperación de información,búsqueda|consulta|catálogo|sistema,1.8,Recuperación y búsqueda de información
+information,ranking de resultados,relevancia|ordenamiento|buscador|consulta,1.3,Recuperación y búsqueda de información
+information,gestión de información,organización|flujo|uso|recurso,1.7,Gestión de información y conocimiento
+information,gestión del conocimiento,aprendizaje|organización|experiencia|transferencia,1.7,Gestión de información y conocimiento
+information,flujo de información,comunicación|transferencia|circulación|organización,1.5,Gestión de información y conocimiento
+information,transferencia de conocimiento,colaboración|aprendizaje|organización|difusión,1.6,Gestión de información y conocimiento
+information,capital intelectual,conocimiento|innovación|organización|valor,1.3,Gestión de información y conocimiento
+information,vigilancia tecnológica,tendencia|patente|innovación|información,1.5,Gestión de información y conocimiento
+information,inteligencia competitiva,mercado|organización|análisis|decisión,1.4,Gestión de información y conocimiento
+information,sistema integrado de gestión bibliotecaria,Koha|biblioteca|catálogo|circulación,1.5,Sistemas y tecnologías de información
+information,repositorio digital,documento|acceso|universidad|preservación,1.7,Sistemas y tecnologías de información
+information,biblioteca digital,colección|digital|acceso|plataforma,1.7,Sistemas y tecnologías de información
+information,interoperabilidad,sistema|metadatos|protocolo|integración,1.6,Sistemas y tecnologías de información
+information,protocolo OAI-PMH,repositorio|cosecha|metadatos|interoperabilidad,1.5,Sistemas y tecnologías de información
+information,datos enlazados,web semántica|URI|ontología|metadatos,1.4,Sistemas y tecnologías de información
+information,inteligencia artificial,automatización|modelo|algoritmo|información,1.5,Sistemas y tecnologías de información
+information,sistema de gestión bibliotecaria,catálogo|circulación|adquisición|biblioteca,1.5,Sistemas y tecnologías de información
+information,bibliometría,producción científica|publicaciones|citas|productividad,1.8,Documentación científica y métricas
+information,cienciometría,indicadores|investigación|producción científica|evaluación,1.8,Documentación científica y métricas
+information,altmetría,redes sociales|mención|impacto|artículos,1.8,Documentación científica y métricas
+information,análisis de citas,citación|referencia|impacto|artículo,1.6,Documentación científica y métricas
+information,red de coautoría,colaboración|autor|investigación|publicación,1.5,Documentación científica y métricas
+information,análisis de coocurrencia,término|palabra clave|red|frecuencia,1.5,Documentación científica y métricas
+information,índice h,citación|autor|impacto|productividad,1.4,Documentación científica y métricas
+information,producción científica,publicación|autoría|investigación|revista,1.7,Documentación científica y métricas
+information,acceso abierto,licencia|publicación|repositorio|disponibilidad,1.8,Comunicación científica y acceso abierto
+information,ciencia abierta,datos|transparencia|reproducibilidad|colaboración,1.7,Comunicación científica y acceso abierto
+information,publicación académica,revista|artículo|editorial|investigación,1.7,Comunicación científica y acceso abierto
+information,preprint,manuscrito|servidor|revisión|publicación,1.4,Comunicación científica y acceso abierto
+information,revisión por pares,evaluación|manuscrito|revista|dictamen,1.6,Comunicación científica y acceso abierto
+information,derechos de autor,licencia|reutilización|obra|publicación,1.5,Comunicación científica y acceso abierto
+information,licencia Creative Commons,reutilización|atribución|acceso abierto|derechos,1.5,Comunicación científica y acceso abierto
+information,ruta verde,repositorio|autoarchivo|acceso abierto|publicación,1.4,Comunicación científica y acceso abierto
+information,alfabetización informacional,usuarios|competencias|formación|búsqueda,1.8,Alfabetización informacional y comportamiento informacional
+information,competencia informacional,evaluación|búsqueda|fuente|uso,1.6,Alfabetización informacional y comportamiento informacional
+information,comportamiento informacional,usuario|necesidad|búsqueda|uso,1.6,Alfabetización informacional y comportamiento informacional
+information,necesidad de información,consulta|usuario|búsqueda|contexto,1.6,Alfabetización informacional y comportamiento informacional
+information,evaluación de fuentes,credibilidad|autoridad|evidencia|calidad,1.5,Alfabetización informacional y comportamiento informacional
+information,desinformación,verificación|fuente|noticia|credibilidad,1.5,Alfabetización informacional y comportamiento informacional
+information,pensamiento crítico,evaluación|argumento|evidencia|fuente,1.4,Alfabetización informacional y comportamiento informacional
+information,mediación informacional,orientación|usuario|acceso|aprendizaje,1.4,Alfabetización informacional y comportamiento informacional
+information,preservación digital,archivo|digital|conservación|repositorio,1.8,"Preservación digital, patrimonio y memoria"
+information,conservación preventiva,deterioro|soporte|documento|ambiente,1.6,"Preservación digital, patrimonio y memoria"
+information,migración de formatos,obsolescencia|archivo|formato|acceso,1.5,"Preservación digital, patrimonio y memoria"
+information,emulación,software|entorno|preservación|formato,1.4,"Preservación digital, patrimonio y memoria"
+information,repositorio de preservación,integridad|archivo|metadatos|custodia,1.5,"Preservación digital, patrimonio y memoria"
+information,patrimonio documental,memoria|colección|archivo|cultura,1.7,"Preservación digital, patrimonio y memoria"
+information,memoria institucional,archivo|organización|historia|documento,1.5,"Preservación digital, patrimonio y memoria"
+information,obsolescencia digital,formato|soporte|tecnología|preservación,1.4,"Preservación digital, patrimonio y memoria"
+correspondence,"Junto con saludar,",saludo|inicio|correo|formal,1.5,Saludo y apertura
+correspondence,Espero que se encuentre bien.,saludo|inicio|correo|formal,1.3,Saludo y apertura
+correspondence,"Por medio de la presente,",comunicación|solicitud|formal|carta,1.4,Saludo y apertura
+correspondence,Me dirijo a usted para,comunicación|solicitud|motivo|formal,1.5,Saludo y apertura
+correspondence,"En atención a su solicitud,",respuesta|consulta|solicitud|antecedente,1.4,Contexto y referencia
+correspondence,"En relación con su consulta,",consulta|referencia|respuesta|antecedente,1.3,Contexto y referencia
+correspondence,Quisiera solicitar,petición|documento|información|gestión,1.5,Solicitudes y consultas
+correspondence,Le agradecería que,petición|confirmación|respuesta|gestión,1.4,Solicitudes y consultas
+correspondence,Me permito consultar,consulta|información|aclaración|formal,1.3,Solicitudes y consultas
+correspondence,¿Sería posible,solicitud|disponibilidad|gestión|consulta,1.2,Solicitudes y consultas
+correspondence,Agradecería recibir,solicitud|documento|información|respuesta,1.3,Solicitudes y consultas
+correspondence,Adjunto encontrará,adjunto|archivo|documento|correo,1.5,Adjuntos y envío
+correspondence,Se adjunta,adjunto|archivo|documento|respaldo,1.4,Adjuntos y envío
+correspondence,"Para su conocimiento,",información|aviso|antecedente|envío,1.2,Adjuntos y envío
+correspondence,Le escribo para dar seguimiento,seguimiento|respuesta|gestión|solicitud,1.5,Seguimiento
+correspondence,Agradezco confirmar recepción,confirmación|recepción|documento|correo,1.4,Seguimiento
+correspondence,Quedo a la espera de su respuesta.,respuesta|seguimiento|consulta|solicitud,1.5,Seguimiento
+correspondence,"Sin otro particular,",cierre|despedida|formal|carta,1.4,Cierre y despedida
+correspondence,"Agradeciendo de antemano,",agradecimiento|cierre|solicitud|despedida,1.3,Cierre y despedida
+correspondence,"Saludos cordiales,",despedida|cierre|correo|formal,1.5,Cierre y despedida
+correspondence,"Atentamente,",despedida|firma|cierre|formal,1.5,Cierre y despedida
+correspondence,Muchas gracias por su atención.,agradecimiento|cierre|atención|despedida,1.3,Cierre y despedida
+marketing_advertising,marketing estratégico,estrategia|mercado|objetivo|planificación,1.6,Marketing estratégico
+marketing_advertising,marketing de contenidos,contenido|audiencia|marca|publicación,1.6,Marketing estratégico
+marketing_advertising,marketing relacional,fidelización|cliente|relación|experiencia,1.5,Marketing estratégico
+marketing_advertising,propuesta de valor,beneficio|cliente|diferenciación|marca,1.6,Marketing estratégico
+marketing_advertising,marketing mix,producto|precio|plaza|promoción,1.5,Marketing estratégico
+marketing_advertising,fidelización de clientes,retención|lealtad|cliente|experiencia,1.5,Marketing estratégico
+marketing_advertising,investigación de mercados,consumidor|demanda|competencia|encuesta,1.6,Investigación y análisis de mercado
+marketing_advertising,análisis de competencia,mercado|competidor|posicionamiento|estrategia,1.5,Investigación y análisis de mercado
+marketing_advertising,estudio de mercado,demanda|oferta|consumidor|tendencia,1.5,Investigación y análisis de mercado
+marketing_advertising,segmentación de mercado,público|audiencia|consumidor|criterio,1.6,Públicos y segmentación
+marketing_advertising,público objetivo,audiencia|consumidor|campaña|segmento,1.6,Públicos y segmentación
+marketing_advertising,buyer persona,cliente|perfil|audiencia|necesidad,1.4,Públicos y segmentación
+marketing_advertising,comportamiento del consumidor,compra|decisión|preferencia|mercado,1.5,Públicos y segmentación
+marketing_advertising,posicionamiento de marca,identidad|mercado|diferenciación|percepción,1.6,Marca y posicionamiento
+marketing_advertising,identidad de marca,imagen|valores|reconocimiento|empresa,1.5,Marca y posicionamiento
+marketing_advertising,branding,marca|identidad|reconocimiento|estrategia,1.5,Marca y posicionamiento
+marketing_advertising,reconocimiento de marca,recordación|audiencia|marca|visibilidad,1.4,Marca y posicionamiento
+marketing_advertising,campaña publicitaria,anuncio|audiencia|medio|objetivo,1.7,Publicidad y creatividad
+marketing_advertising,creatividad publicitaria,mensaje|concepto|anuncio|campaña,1.5,Publicidad y creatividad
+marketing_advertising,copywriting,texto|persuasión|anuncio|conversión,1.5,Publicidad y creatividad
+marketing_advertising,eslogan,marca|mensaje|campaña|identidad,1.3,Publicidad y creatividad
+marketing_advertising,llamada a la acción,CTA|clic|conversión|botón,1.5,Publicidad y creatividad
+marketing_advertising,publicidad programática,anuncio|automatización|segmentación|plataforma,1.5,Publicidad y creatividad
+marketing_advertising,marketing digital,web|redes sociales|campaña|plataforma,1.7,Marketing digital y métricas
+marketing_advertising,optimización para motores de búsqueda,SEO|posicionamiento|buscador|tráfico,1.5,Marketing digital y métricas
+marketing_advertising,marketing en buscadores,SEM|anuncios|palabras clave|campaña,1.4,Marketing digital y métricas
+marketing_advertising,redes sociales,audiencia|contenido|interacción|publicación,1.6,Marketing digital y métricas
+marketing_advertising,tasa de conversión,visita|acción|campaña|resultado,1.5,Marketing digital y métricas
+marketing_advertising,tasa de clics,CTR|impresión|anuncio|clic,1.4,Marketing digital y métricas
+marketing_advertising,impresiones,alcance|anuncio|visualización|campaña,1.3,Marketing digital y métricas
+marketing_advertising,alcance,audiencia|campaña|visualización|publicación,1.3,Marketing digital y métricas
+marketing_advertising,engagement,interacción|audiencia|marca|redes sociales,1.4,Marketing digital y métricas
+marketing_advertising,costo por clic,CPC|anuncio|presupuesto|campaña,1.3,Marketing digital y métricas
+marketing_advertising,costo por mil impresiones,CPM|presupuesto|anuncio|campaña,1.2,Marketing digital y métricas
