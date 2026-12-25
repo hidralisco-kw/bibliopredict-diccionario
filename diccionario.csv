@@ -1425,3 +1425,316 @@ chain,se suma a esto,,1.0,Cadenas generales de redacción,,
 chain,a ello se agrega,,1.0,Cadenas generales de redacción,,
 chain,junto con lo anterior,,1.0,Cadenas generales de redacción,,
 chain,de igual manera se,,1.0,Cadenas generales de redacción,,
+keyword,metodología,investigación|diseño|estudio|protocolo,1.2,metodología de la investigación,,método científico|diseño metodológico|enfoque metodológico|investigación exploratoria
+keyword,método científico,investigación|diseño|estudio|protocolo,1.2,metodología de la investigación,,diseño metodológico|enfoque metodológico|diseño de investigación|investigación descriptiva
+keyword,diseño metodológico,investigación|diseño|estudio|protocolo,1.2,metodología de la investigación,,enfoque metodológico|diseño de investigación|investigación exploratoria|investigación explicativa
+keyword,enfoque metodológico,investigación|diseño|estudio|protocolo,1.2,metodología de la investigación,,diseño de investigación|investigación exploratoria|investigación descriptiva|investigación correlacional
+keyword,diseño de investigación,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,investigación exploratoria|investigación descriptiva|investigación explicativa|investigación cualitativa
+keyword,investigación exploratoria,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,investigación descriptiva|investigación explicativa|investigación correlacional|investigación cuantitativa
+keyword,investigación descriptiva,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,investigación explicativa|investigación correlacional|investigación cualitativa|investigación mixta
+keyword,investigación explicativa,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,investigación correlacional|investigación cualitativa|investigación cuantitativa|estudio de caso
+keyword,investigación correlacional,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,investigación cualitativa|investigación cuantitativa|investigación mixta|investigación documental
+keyword,investigación cualitativa,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,investigación cuantitativa|investigación mixta|estudio de caso|investigación-acción
+keyword,investigación cuantitativa,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,investigación mixta|estudio de caso|investigación documental|investigación evaluativa
+keyword,investigación mixta,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,estudio de caso|investigación documental|investigación-acción|investigación aplicada
+keyword,estudio de caso,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,investigación documental|investigación-acción|investigación evaluativa|investigación básica
+keyword,investigación documental,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,investigación-acción|investigación evaluativa|investigación aplicada|protocolo de investigación
+keyword,investigación-acción,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,investigación evaluativa|investigación aplicada|investigación básica|pregunta de investigación
+keyword,investigación evaluativa,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,investigación aplicada|investigación básica|protocolo de investigación|metodología
+keyword,investigación aplicada,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,investigación básica|protocolo de investigación|pregunta de investigación|método científico
+keyword,investigación básica,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,protocolo de investigación|pregunta de investigación|metodología|diseño metodológico
+keyword,protocolo de investigación,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,pregunta de investigación|metodología|método científico|enfoque metodológico
+keyword,pregunta de investigación,investigación|diseño|estudio|protocolo,1.0,metodología de la investigación,,metodología|método científico|diseño metodológico|diseño de investigación
+keyword,técnica de investigación,recolección|medición|registro|observación,1.2,técnicas e instrumentos,,instrumento de recolección de datos|entrevista semiestructurada|entrevista en profundidad|observación participante
+keyword,instrumento de recolección de datos,recolección|medición|registro|observación,1.2,técnicas e instrumentos,,entrevista semiestructurada|entrevista en profundidad|grupo focal|observación no participante
+keyword,entrevista semiestructurada,recolección|medición|registro|observación,1.2,técnicas e instrumentos,,entrevista en profundidad|grupo focal|observación participante|encuesta
+keyword,entrevista en profundidad,recolección|medición|registro|observación,1.2,técnicas e instrumentos,,grupo focal|observación participante|observación no participante|cuestionario
+keyword,grupo focal,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,observación participante|observación no participante|encuesta|escala de medición
+keyword,observación participante,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,observación no participante|encuesta|cuestionario|análisis documental
+keyword,observación no participante,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,encuesta|cuestionario|escala de medición|análisis de contenido
+keyword,encuesta,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,cuestionario|escala de medición|análisis documental|ficha de registro
+keyword,cuestionario,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,escala de medición|análisis documental|análisis de contenido|diario de campo
+keyword,escala de medición,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,análisis documental|análisis de contenido|ficha de registro|guía de entrevista
+keyword,análisis documental,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,análisis de contenido|ficha de registro|diario de campo|prueba piloto
+keyword,análisis de contenido,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,ficha de registro|diario de campo|guía de entrevista|validación de instrumentos
+keyword,ficha de registro,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,diario de campo|guía de entrevista|prueba piloto|consentimiento informado
+keyword,diario de campo,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,guía de entrevista|prueba piloto|validación de instrumentos|muestreo
+keyword,guía de entrevista,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,prueba piloto|validación de instrumentos|consentimiento informado|triangulación metodológica
+keyword,prueba piloto,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,validación de instrumentos|consentimiento informado|muestreo|técnica de investigación
+keyword,validación de instrumentos,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,consentimiento informado|muestreo|triangulación metodológica|instrumento de recolección de datos
+keyword,consentimiento informado,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,muestreo|triangulación metodológica|técnica de investigación|entrevista semiestructurada
+keyword,muestreo,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,triangulación metodológica|técnica de investigación|instrumento de recolección de datos|entrevista en profundidad
+keyword,triangulación metodológica,recolección|medición|registro|observación,1.0,técnicas e instrumentos,,técnica de investigación|instrumento de recolección de datos|entrevista semiestructurada|grupo focal
+keyword,análisis de datos,datos|resultados|evidencia|interpretación,1.2,análisis de datos,,análisis estadístico|estadística descriptiva|estadística inferencial|análisis cualitativo
+keyword,análisis estadístico,datos|resultados|evidencia|interpretación,1.2,análisis de datos,,estadística descriptiva|estadística inferencial|análisis temático|análisis cuantitativo
+keyword,estadística descriptiva,datos|resultados|evidencia|interpretación,1.2,análisis de datos,,estadística inferencial|análisis temático|análisis cualitativo|codificación abierta
+keyword,estadística inferencial,datos|resultados|evidencia|interpretación,1.2,análisis de datos,,análisis temático|análisis cualitativo|análisis cuantitativo|codificación axial
+keyword,análisis temático,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,análisis cualitativo|análisis cuantitativo|codificación abierta|codificación selectiva
+keyword,análisis cualitativo,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,análisis cuantitativo|codificación abierta|codificación axial|categoría analítica
+keyword,análisis cuantitativo,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,codificación abierta|codificación axial|codificación selectiva|unidad de análisis
+keyword,codificación abierta,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,codificación axial|codificación selectiva|categoría analítica|unidad de registro
+keyword,codificación axial,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,codificación selectiva|categoría analítica|unidad de análisis|frecuencia relativa
+keyword,codificación selectiva,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,categoría analítica|unidad de análisis|unidad de registro|frecuencia absoluta
+keyword,categoría analítica,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,unidad de análisis|unidad de registro|frecuencia relativa|distribución de frecuencias
+keyword,unidad de análisis,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,unidad de registro|frecuencia relativa|frecuencia absoluta|tabla de contingencia
+keyword,unidad de registro,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,frecuencia relativa|frecuencia absoluta|distribución de frecuencias|correlación
+keyword,frecuencia relativa,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,frecuencia absoluta|distribución de frecuencias|tabla de contingencia|regresión
+keyword,frecuencia absoluta,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,distribución de frecuencias|tabla de contingencia|correlación|significancia estadística
+keyword,distribución de frecuencias,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,tabla de contingencia|correlación|regresión|análisis de datos
+keyword,tabla de contingencia,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,correlación|regresión|significancia estadística|análisis estadístico
+keyword,correlación,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,regresión|significancia estadística|análisis de datos|estadística descriptiva
+keyword,regresión,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,significancia estadística|análisis de datos|análisis estadístico|estadística inferencial
+keyword,significancia estadística,datos|resultados|evidencia|interpretación,1.0,análisis de datos,,análisis de datos|análisis estadístico|estadística descriptiva|análisis temático
+keyword,epistemología,conocimiento|ciencia|paradigma|teoría,1.2,epistemología y teoría,,ontología|paradigma científico|marco epistemológico|marco conceptual
+keyword,ontología,conocimiento|ciencia|paradigma|teoría,1.2,epistemología y teoría,,paradigma científico|marco epistemológico|marco teórico|fundamento teórico
+keyword,paradigma científico,conocimiento|ciencia|paradigma|teoría,1.2,epistemología y teoría,,marco epistemológico|marco teórico|marco conceptual|construcción del conocimiento
+keyword,marco epistemológico,conocimiento|ciencia|paradigma|teoría,1.2,epistemología y teoría,,marco teórico|marco conceptual|fundamento teórico|producción de conocimiento
+keyword,marco teórico,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,marco conceptual|fundamento teórico|construcción del conocimiento|conocimiento científico
+keyword,marco conceptual,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,fundamento teórico|construcción del conocimiento|producción de conocimiento|conocimiento situado
+keyword,fundamento teórico,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,construcción del conocimiento|producción de conocimiento|conocimiento científico|objetividad
+keyword,construcción del conocimiento,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,producción de conocimiento|conocimiento científico|conocimiento situado|subjetividad
+keyword,producción de conocimiento,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,conocimiento científico|conocimiento situado|objetividad|intersubjetividad
+keyword,conocimiento científico,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,conocimiento situado|objetividad|subjetividad|racionalidad científica
+keyword,conocimiento situado,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,objetividad|subjetividad|intersubjetividad|teoría
+keyword,objetividad,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,subjetividad|intersubjetividad|racionalidad científica|modelo conceptual
+keyword,subjetividad,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,intersubjetividad|racionalidad científica|teoría|perspectiva teórica
+keyword,intersubjetividad,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,racionalidad científica|teoría|modelo conceptual|estado del arte
+keyword,racionalidad científica,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,teoría|modelo conceptual|perspectiva teórica|revisión de literatura
+keyword,teoría,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,modelo conceptual|perspectiva teórica|estado del arte|epistemología
+keyword,modelo conceptual,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,perspectiva teórica|estado del arte|revisión de literatura|ontología
+keyword,perspectiva teórica,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,estado del arte|revisión de literatura|epistemología|paradigma científico
+keyword,estado del arte,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,revisión de literatura|epistemología|ontología|marco epistemológico
+keyword,revisión de literatura,conocimiento|ciencia|paradigma|teoría,1.0,epistemología y teoría,,epistemología|ontología|paradigma científico|marco teórico
+keyword,argumentación,argumento|evidencia|discusión|interpretación,1.2,argumentación académica,,tesis central|premisa|argumento|refutación
+keyword,tesis central,argumento|evidencia|discusión|interpretación,1.2,argumentación académica,,premisa|argumento|contraargumento|evidencia empírica
+keyword,premisa,argumento|evidencia|discusión|interpretación,1.2,argumentación académica,,argumento|contraargumento|refutación|evidencia documental
+keyword,argumento,argumento|evidencia|discusión|interpretación,1.2,argumentación académica,,contraargumento|refutación|evidencia empírica|respaldo teórico
+keyword,contraargumento,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,refutación|evidencia empírica|evidencia documental|razonamiento deductivo
+keyword,refutación,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,evidencia empírica|evidencia documental|respaldo teórico|razonamiento inductivo
+keyword,evidencia empírica,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,evidencia documental|respaldo teórico|razonamiento deductivo|inferencia
+keyword,evidencia documental,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,respaldo teórico|razonamiento deductivo|razonamiento inductivo|interpretación crítica
+keyword,respaldo teórico,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,razonamiento deductivo|razonamiento inductivo|inferencia|discusión de resultados
+keyword,razonamiento deductivo,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,razonamiento inductivo|inferencia|interpretación crítica|contraste de perspectivas
+keyword,razonamiento inductivo,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,inferencia|interpretación crítica|discusión de resultados|relación causal
+keyword,inferencia,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,interpretación crítica|discusión de resultados|contraste de perspectivas|problematización
+keyword,interpretación crítica,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,discusión de resultados|contraste de perspectivas|relación causal|delimitación del problema
+keyword,discusión de resultados,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,contraste de perspectivas|relación causal|problematización|vacío de investigación
+keyword,contraste de perspectivas,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,relación causal|problematización|delimitación del problema|aporte original
+keyword,relación causal,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,problematización|delimitación del problema|vacío de investigación|argumentación
+keyword,problematización,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,delimitación del problema|vacío de investigación|aporte original|tesis central
+keyword,delimitación del problema,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,vacío de investigación|aporte original|argumentación|premisa
+keyword,vacío de investigación,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,aporte original|argumentación|tesis central|argumento
+keyword,aporte original,argumento|evidencia|discusión|interpretación,1.0,argumentación académica,,argumentación|tesis central|premisa|contraargumento
+keyword,publicación científica,artículo|revista|editorial|evaluación,1.2,publicación científica,,artículo de investigación|artículo de revisión|artículo de reflexión|revista académica
+keyword,artículo de investigación,artículo|revista|editorial|evaluación,1.2,publicación científica,,artículo de revisión|artículo de reflexión|revista científica|proceso editorial
+keyword,artículo de revisión,artículo|revista|editorial|evaluación,1.2,publicación científica,,artículo de reflexión|revista científica|revista académica|evaluación por pares
+keyword,artículo de reflexión,artículo|revista|editorial|evaluación,1.2,publicación científica,,revista científica|revista académica|proceso editorial|revisión por pares
+keyword,revista científica,artículo|revista|editorial|evaluación,1.0,publicación científica,,revista académica|proceso editorial|evaluación por pares|manuscrito
+keyword,revista académica,artículo|revista|editorial|evaluación,1.0,publicación científica,,proceso editorial|evaluación por pares|revisión por pares|preprint
+keyword,proceso editorial,artículo|revista|editorial|evaluación,1.0,publicación científica,,evaluación por pares|revisión por pares|manuscrito|posprint
+keyword,evaluación por pares,artículo|revista|editorial|evaluación,1.0,publicación científica,,revisión por pares|manuscrito|preprint|versión publicada
+keyword,revisión por pares,artículo|revista|editorial|evaluación,1.0,publicación científica,,manuscrito|preprint|posprint|política editorial
+keyword,manuscrito,artículo|revista|editorial|evaluación,1.0,publicación científica,,preprint|posprint|versión publicada|normas para autores
+keyword,preprint,artículo|revista|editorial|evaluación,1.0,publicación científica,,posprint|versión publicada|política editorial|ética editorial
+keyword,posprint,artículo|revista|editorial|evaluación,1.0,publicación científica,,versión publicada|política editorial|normas para autores|retractación
+keyword,versión publicada,artículo|revista|editorial|evaluación,1.0,publicación científica,,política editorial|normas para autores|ética editorial|corrección editorial
+keyword,política editorial,artículo|revista|editorial|evaluación,1.0,publicación científica,,normas para autores|ética editorial|retractación|carta al editor
+keyword,normas para autores,artículo|revista|editorial|evaluación,1.0,publicación científica,,ética editorial|retractación|corrección editorial|comunicación científica
+keyword,ética editorial,artículo|revista|editorial|evaluación,1.0,publicación científica,,retractación|corrección editorial|carta al editor|publicación científica
+keyword,retractación,artículo|revista|editorial|evaluación,1.0,publicación científica,,corrección editorial|carta al editor|comunicación científica|artículo de investigación
+keyword,corrección editorial,artículo|revista|editorial|evaluación,1.0,publicación científica,,carta al editor|comunicación científica|publicación científica|artículo de revisión
+keyword,carta al editor,artículo|revista|editorial|evaluación,1.0,publicación científica,,comunicación científica|publicación científica|artículo de investigación|artículo de reflexión
+keyword,comunicación científica,artículo|revista|editorial|evaluación,1.0,publicación científica,,publicación científica|artículo de investigación|artículo de revisión|revista científica
+keyword,ciencia abierta,acceso|datos|reutilización|transparencia,1.2,ciencia abierta,,acceso abierto|datos abiertos|recursos educativos abiertos|evaluación abierta
+keyword,acceso abierto,acceso|datos|reutilización|transparencia,1.2,ciencia abierta,,datos abiertos|recursos educativos abiertos|infraestructura abierta|revisión abierta
+keyword,datos abiertos,acceso|datos|reutilización|transparencia,1.2,ciencia abierta,,recursos educativos abiertos|infraestructura abierta|evaluación abierta|metodología abierta
+keyword,recursos educativos abiertos,acceso|datos|reutilización|transparencia,1.2,ciencia abierta,,infraestructura abierta|evaluación abierta|revisión abierta|software abierto
+keyword,infraestructura abierta,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,evaluación abierta|revisión abierta|metodología abierta|licencia abierta
+keyword,evaluación abierta,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,revisión abierta|metodología abierta|software abierto|reproducibilidad
+keyword,revisión abierta,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,metodología abierta|software abierto|licencia abierta|reutilización de datos
+keyword,metodología abierta,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,software abierto|licencia abierta|reproducibilidad|transparencia científica
+keyword,software abierto,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,licencia abierta|reproducibilidad|reutilización de datos|repositorio abierto
+keyword,licencia abierta,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,reproducibilidad|reutilización de datos|transparencia científica|vía dorada
+keyword,reproducibilidad,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,reutilización de datos|transparencia científica|repositorio abierto|vía verde
+keyword,reutilización de datos,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,transparencia científica|repositorio abierto|vía dorada|vía diamante
+keyword,transparencia científica,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,repositorio abierto|vía dorada|vía verde|acceso público
+keyword,repositorio abierto,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,vía dorada|vía verde|vía diamante|conocimiento abierto
+keyword,vía dorada,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,vía verde|vía diamante|acceso público|democratización del conocimiento
+keyword,vía verde,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,vía diamante|acceso público|conocimiento abierto|ciencia abierta
+keyword,vía diamante,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,acceso público|conocimiento abierto|democratización del conocimiento|acceso abierto
+keyword,acceso público,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,conocimiento abierto|democratización del conocimiento|ciencia abierta|datos abiertos
+keyword,conocimiento abierto,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,democratización del conocimiento|ciencia abierta|acceso abierto|recursos educativos abiertos
+keyword,democratización del conocimiento,acceso|datos|reutilización|transparencia,1.0,ciencia abierta,,ciencia abierta|acceso abierto|datos abiertos|infraestructura abierta
+keyword,documento de archivo,documento|archivo|ciclo|valoración,1.2,gestión documental,,expediente|serie documental|subserie documental|tabla de retención documental
+keyword,expediente,documento|archivo|ciclo|valoración,1.2,gestión documental,,serie documental|subserie documental|cuadro de clasificación|valoración documental
+keyword,serie documental,documento|archivo|ciclo|valoración,1.2,gestión documental,,subserie documental|cuadro de clasificación|tabla de retención documental|transferencia documental
+keyword,subserie documental,documento|archivo|ciclo|valoración,1.0,gestión documental,,cuadro de clasificación|tabla de retención documental|valoración documental|disposición documental
+keyword,cuadro de clasificación,documento|archivo|ciclo|valoración,1.0,gestión documental,,tabla de retención documental|valoración documental|transferencia documental|ciclo de vida documental
+keyword,tabla de retención documental,documento|archivo|ciclo|valoración,1.0,gestión documental,,valoración documental|transferencia documental|disposición documental|gestión de documentos electrónicos
+keyword,valoración documental,documento|archivo|ciclo|valoración,1.0,gestión documental,,transferencia documental|disposición documental|ciclo de vida documental|documento electrónico
+keyword,transferencia documental,documento|archivo|ciclo|valoración,1.0,gestión documental,,disposición documental|ciclo de vida documental|gestión de documentos electrónicos|metadatos archivísticos
+keyword,disposición documental,documento|archivo|ciclo|valoración,1.0,gestión documental,,ciclo de vida documental|gestión de documentos electrónicos|documento electrónico|descripción archivística
+keyword,ciclo de vida documental,documento|archivo|ciclo|valoración,1.0,gestión documental,,gestión de documentos electrónicos|documento electrónico|metadatos archivísticos|principio de procedencia
+keyword,gestión de documentos electrónicos,documento|archivo|ciclo|valoración,1.0,gestión documental,,documento electrónico|metadatos archivísticos|descripción archivística|orden original
+keyword,documento electrónico,documento|archivo|ciclo|valoración,1.0,gestión documental,,metadatos archivísticos|descripción archivística|principio de procedencia|fondo documental
+keyword,metadatos archivísticos,documento|archivo|ciclo|valoración,1.0,gestión documental,,descripción archivística|principio de procedencia|orden original|archivo intermedio
+keyword,descripción archivística,documento|archivo|ciclo|valoración,1.0,gestión documental,,principio de procedencia|orden original|fondo documental|archivo histórico
+keyword,principio de procedencia,documento|archivo|ciclo|valoración,1.0,gestión documental,,orden original|fondo documental|archivo intermedio|gestión documental
+keyword,orden original,documento|archivo|ciclo|valoración,1.0,gestión documental,,fondo documental|archivo intermedio|archivo histórico|documento de archivo
+keyword,fondo documental,documento|archivo|ciclo|valoración,1.0,gestión documental,,archivo intermedio|archivo histórico|gestión documental|expediente
+keyword,archivo intermedio,documento|archivo|ciclo|valoración,1.0,gestión documental,,archivo histórico|gestión documental|documento de archivo|serie documental
+keyword,archivo histórico,documento|archivo|ciclo|valoración,1.0,gestión documental,,gestión documental|documento de archivo|expediente|subserie documental
+keyword,organización del conocimiento,clasificación|descripción|vocabulario|indización,1.2,organización del conocimiento,,sistema de organización del conocimiento|tesauro|taxonomía|vocabulario controlado
+keyword,sistema de organización del conocimiento,clasificación|descripción|vocabulario|indización,1.2,organización del conocimiento,,tesauro|taxonomía|ontología informática|encabezamiento de materia
+keyword,tesauro,clasificación|descripción|vocabulario|indización,1.2,organización del conocimiento,,taxonomía|ontología informática|vocabulario controlado|lista de autoridades
+keyword,taxonomía,clasificación|descripción|vocabulario|indización,1.2,organización del conocimiento,,ontología informática|vocabulario controlado|encabezamiento de materia|clasificación bibliográfica
+keyword,ontología informática,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,vocabulario controlado|encabezamiento de materia|lista de autoridades|clasificación facetada
+keyword,vocabulario controlado,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,encabezamiento de materia|lista de autoridades|clasificación bibliográfica|indización
+keyword,encabezamiento de materia,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,lista de autoridades|clasificación bibliográfica|clasificación facetada|resumen documental
+keyword,lista de autoridades,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,clasificación bibliográfica|clasificación facetada|indización|análisis de contenido documental
+keyword,clasificación bibliográfica,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,clasificación facetada|indización|resumen documental|control terminológico
+keyword,clasificación facetada,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,indización|resumen documental|análisis de contenido documental|relación jerárquica
+keyword,indización,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,resumen documental|análisis de contenido documental|control terminológico|relación asociativa
+keyword,resumen documental,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,análisis de contenido documental|control terminológico|relación jerárquica|relación de equivalencia
+keyword,análisis de contenido documental,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,control terminológico|relación jerárquica|relación asociativa|notación clasificatoria
+keyword,control terminológico,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,relación jerárquica|relación asociativa|relación de equivalencia|lenguaje documental
+keyword,relación jerárquica,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,relación asociativa|relación de equivalencia|notación clasificatoria|punto de acceso
+keyword,relación asociativa,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,relación de equivalencia|notación clasificatoria|lenguaje documental|organización del conocimiento
+keyword,relación de equivalencia,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,notación clasificatoria|lenguaje documental|punto de acceso|sistema de organización del conocimiento
+keyword,notación clasificatoria,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,lenguaje documental|punto de acceso|organización del conocimiento|tesauro
+keyword,lenguaje documental,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,punto de acceso|organización del conocimiento|sistema de organización del conocimiento|taxonomía
+keyword,punto de acceso,clasificación|descripción|vocabulario|indización,1.0,organización del conocimiento,,organización del conocimiento|sistema de organización del conocimiento|tesauro|ontología informática
+keyword,servicio bibliotecario,usuarios|colección|referencia|circulación,1.2,servicios bibliotecarios,,servicio de referencia|referencia virtual|préstamo bibliotecario|desarrollo de colecciones
+keyword,servicio de referencia,usuarios|colección|referencia|circulación,1.2,servicios bibliotecarios,,referencia virtual|préstamo bibliotecario|circulación bibliotecaria|formación de usuarios
+keyword,referencia virtual,usuarios|colección|referencia|circulación,1.2,servicios bibliotecarios,,préstamo bibliotecario|circulación bibliotecaria|desarrollo de colecciones|estudio de usuarios
+keyword,préstamo bibliotecario,usuarios|colección|referencia|circulación,1.2,servicios bibliotecarios,,circulación bibliotecaria|desarrollo de colecciones|formación de usuarios|necesidad de información
+keyword,circulación bibliotecaria,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,desarrollo de colecciones|formación de usuarios|estudio de usuarios|comportamiento informacional
+keyword,desarrollo de colecciones,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,formación de usuarios|estudio de usuarios|necesidad de información|experiencia de usuario
+keyword,formación de usuarios,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,estudio de usuarios|necesidad de información|comportamiento informacional|accesibilidad bibliotecaria
+keyword,estudio de usuarios,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,necesidad de información|comportamiento informacional|experiencia de usuario|biblioteca pública
+keyword,necesidad de información,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,comportamiento informacional|experiencia de usuario|accesibilidad bibliotecaria|biblioteca universitaria
+keyword,comportamiento informacional,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,experiencia de usuario|accesibilidad bibliotecaria|biblioteca pública|biblioteca escolar
+keyword,experiencia de usuario,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,accesibilidad bibliotecaria|biblioteca pública|biblioteca universitaria|biblioteca especializada
+keyword,accesibilidad bibliotecaria,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,biblioteca pública|biblioteca universitaria|biblioteca escolar|biblioteca nacional
+keyword,biblioteca pública,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,biblioteca universitaria|biblioteca escolar|biblioteca especializada|servicio de extensión
+keyword,biblioteca universitaria,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,biblioteca escolar|biblioteca especializada|biblioteca nacional|alfabetización mediática
+keyword,biblioteca escolar,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,biblioteca especializada|biblioteca nacional|servicio de extensión|alfabetización digital
+keyword,biblioteca especializada,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,biblioteca nacional|servicio de extensión|alfabetización mediática|servicio bibliotecario
+keyword,biblioteca nacional,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,servicio de extensión|alfabetización mediática|alfabetización digital|servicio de referencia
+keyword,servicio de extensión,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,alfabetización mediática|alfabetización digital|servicio bibliotecario|referencia virtual
+keyword,alfabetización mediática,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,alfabetización digital|servicio bibliotecario|servicio de referencia|préstamo bibliotecario
+keyword,alfabetización digital,usuarios|colección|referencia|circulación,1.0,servicios bibliotecarios,,servicio bibliotecario|servicio de referencia|referencia virtual|circulación bibliotecaria
+keyword,tecnologías de información,sistema|plataforma|interoperabilidad|automatización,1.2,tecnologías de información,,sistema integrado de gestión bibliotecaria|catálogo en línea|descubrimiento bibliográfico|protocolo de intercambio
+keyword,sistema integrado de gestión bibliotecaria,sistema|plataforma|interoperabilidad|automatización,1.2,tecnologías de información,,catálogo en línea|descubrimiento bibliográfico|interoperabilidad|metadatos
+keyword,catálogo en línea,sistema|plataforma|interoperabilidad|automatización,1.2,tecnologías de información,,descubrimiento bibliográfico|interoperabilidad|protocolo de intercambio|identificador persistente
+keyword,descubrimiento bibliográfico,sistema|plataforma|interoperabilidad|automatización,1.2,tecnologías de información,,interoperabilidad|protocolo de intercambio|metadatos|repositorio institucional
+keyword,interoperabilidad,sistema|plataforma|interoperabilidad|automatización,1.0,tecnologías de información,,protocolo de intercambio|metadatos|identificador persistente|biblioteca digital
+keyword,protocolo de intercambio,sistema|plataforma|interoperabilidad|automatización,1.0,tecnologías de información,,metadatos|identificador persistente|repositorio institucional|preservación digital
+keyword,identificador persistente,sistema|plataforma|interoperabilidad|automatización,1.0,tecnologías de información,,repositorio institucional|biblioteca digital|preservación digital|inteligencia artificial
+keyword,biblioteca digital,sistema|plataforma|interoperabilidad|automatización,1.0,tecnologías de información,,preservación digital|digitalización|inteligencia artificial|procesamiento de lenguaje natural
+keyword,digitalización,sistema|plataforma|interoperabilidad|automatización,1.0,tecnologías de información,,inteligencia artificial|aprendizaje automático|procesamiento de lenguaje natural|datos enlazados
+keyword,inteligencia artificial,sistema|plataforma|interoperabilidad|automatización,1.0,tecnologías de información,,aprendizaje automático|procesamiento de lenguaje natural|minería de textos|web semántica
+keyword,aprendizaje automático,sistema|plataforma|interoperabilidad|automatización,1.0,tecnologías de información,,procesamiento de lenguaje natural|minería de textos|datos enlazados|computación en la nube
+keyword,procesamiento de lenguaje natural,sistema|plataforma|interoperabilidad|automatización,1.0,tecnologías de información,,minería de textos|datos enlazados|web semántica|software libre
+keyword,minería de textos,sistema|plataforma|interoperabilidad|automatización,1.0,tecnologías de información,,datos enlazados|web semántica|computación en la nube|tecnologías de información
+keyword,datos enlazados,sistema|plataforma|interoperabilidad|automatización,1.0,tecnologías de información,,web semántica|computación en la nube|software libre|sistema integrado de gestión bibliotecaria
+keyword,web semántica,sistema|plataforma|interoperabilidad|automatización,1.0,tecnologías de información,,computación en la nube|software libre|tecnologías de información|catálogo en línea
+keyword,computación en la nube,sistema|plataforma|interoperabilidad|automatización,1.0,tecnologías de información,,software libre|tecnologías de información|sistema integrado de gestión bibliotecaria|descubrimiento bibliográfico
+keyword,software libre,sistema|plataforma|interoperabilidad|automatización,1.0,tecnologías de información,,tecnologías de información|sistema integrado de gestión bibliotecaria|catálogo en línea|interoperabilidad
+keyword,competencia informacional,búsqueda|evaluación|fuentes|competencias,1.2,alfabetización informacional,,competencia digital|búsqueda de información|estrategia de búsqueda|credibilidad de la información
+keyword,competencia digital,búsqueda|evaluación|fuentes|competencias,1.2,alfabetización informacional,,búsqueda de información|estrategia de búsqueda|evaluación de fuentes|autoridad de la fuente
+keyword,búsqueda de información,búsqueda|evaluación|fuentes|competencias,1.2,alfabetización informacional,,estrategia de búsqueda|evaluación de fuentes|credibilidad de la información|desinformación
+keyword,estrategia de búsqueda,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,evaluación de fuentes|credibilidad de la información|autoridad de la fuente|verificación de datos
+keyword,evaluación de fuentes,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,credibilidad de la información|autoridad de la fuente|desinformación|pensamiento crítico
+keyword,credibilidad de la información,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,autoridad de la fuente|desinformación|verificación de datos|uso ético de la información
+keyword,autoridad de la fuente,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,desinformación|verificación de datos|pensamiento crítico|citación académica
+keyword,desinformación,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,verificación de datos|pensamiento crítico|uso ético de la información|plagio académico
+keyword,verificación de datos,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,pensamiento crítico|uso ético de la información|citación académica|integridad académica
+keyword,pensamiento crítico,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,uso ético de la información|citación académica|plagio académico|alfabetización mediática e informacional
+keyword,uso ético de la información,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,citación académica|plagio académico|integridad académica|necesidad informativa
+keyword,citación académica,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,plagio académico|integridad académica|alfabetización mediática e informacional|formulación de consultas
+keyword,plagio académico,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,integridad académica|alfabetización mediática e informacional|necesidad informativa|recuperación de información
+keyword,integridad académica,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,alfabetización mediática e informacional|necesidad informativa|formulación de consultas|curación de contenidos
+keyword,alfabetización mediática e informacional,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,necesidad informativa|formulación de consultas|recuperación de información|alfabetización informacional
+keyword,necesidad informativa,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,formulación de consultas|recuperación de información|curación de contenidos|competencia informacional
+keyword,formulación de consultas,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,recuperación de información|curación de contenidos|alfabetización informacional|competencia digital
+keyword,curación de contenidos,búsqueda|evaluación|fuentes|competencias,1.0,alfabetización informacional,,alfabetización informacional|competencia informacional|competencia digital|estrategia de búsqueda
+keyword,indicador científico,indicador|impacto|producción|citación,1.2,métricas y evaluación científica,,indicador bibliométrico|indicador cienciométrico|indicador altmétrico|productividad científica
+keyword,indicador bibliométrico,indicador|impacto|producción|citación,1.2,métricas y evaluación científica,,indicador cienciométrico|indicador altmétrico|producción científica|impacto científico
+keyword,indicador cienciométrico,indicador|impacto|producción|citación,1.2,métricas y evaluación científica,,indicador altmétrico|producción científica|productividad científica|impacto normalizado
+keyword,indicador altmétrico,indicador|impacto|producción|citación,1.2,métricas y evaluación científica,,producción científica|productividad científica|impacto científico|tasa de citación
+keyword,producción científica,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,productividad científica|impacto científico|impacto normalizado|índice h
+keyword,productividad científica,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,impacto científico|impacto normalizado|tasa de citación|índice g
+keyword,impacto científico,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,impacto normalizado|tasa de citación|índice h|factor de impacto
+keyword,impacto normalizado,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,tasa de citación|índice h|índice g|cuartil de revista
+keyword,tasa de citación,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,índice h|índice g|factor de impacto|colaboración científica
+keyword,índice h,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,índice g|factor de impacto|cuartil de revista|red de coautoría
+keyword,índice g,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,factor de impacto|cuartil de revista|colaboración científica|análisis de citaciones
+keyword,cuartil de revista,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,colaboración científica|red de coautoría|análisis de citaciones|visibilidad científica
+keyword,colaboración científica,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,red de coautoría|análisis de citaciones|citación normalizada|excelencia investigadora
+keyword,red de coautoría,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,análisis de citaciones|citación normalizada|visibilidad científica|evaluación de la investigación
+keyword,análisis de citaciones,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,citación normalizada|visibilidad científica|excelencia investigadora|indicador científico
+keyword,citación normalizada,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,visibilidad científica|excelencia investigadora|evaluación de la investigación|indicador bibliométrico
+keyword,visibilidad científica,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,excelencia investigadora|evaluación de la investigación|indicador científico|indicador cienciométrico
+keyword,excelencia investigadora,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,evaluación de la investigación|indicador científico|indicador bibliométrico|indicador altmétrico
+keyword,evaluación de la investigación,indicador|impacto|producción|citación,1.0,métricas y evaluación científica,,indicador científico|indicador bibliométrico|indicador cienciométrico|producción científica
+keyword,patrimonio documental,memoria|conservación|colección|patrimonio,1.2,patrimonio y preservación,,memoria colectiva|memoria institucional|preservación documental|restauración documental
+keyword,memoria colectiva,memoria|conservación|colección|patrimonio,1.2,patrimonio y preservación,,memoria institucional|preservación documental|conservación preventiva|material bibliográfico
+keyword,memoria institucional,memoria|conservación|colección|patrimonio,1.2,patrimonio y preservación,,preservación documental|conservación preventiva|restauración documental|colección patrimonial
+keyword,preservación documental,memoria|conservación|colección|patrimonio,1.2,patrimonio y preservación,,conservación preventiva|restauración documental|material bibliográfico|fondo antiguo
+keyword,conservación preventiva,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,restauración documental|material bibliográfico|colección patrimonial|patrimonio bibliográfico
+keyword,restauración documental,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,material bibliográfico|colección patrimonial|fondo antiguo|patrimonio cultural
+keyword,material bibliográfico,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,colección patrimonial|fondo antiguo|patrimonio bibliográfico|patrimonio digital
+keyword,colección patrimonial,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,fondo antiguo|patrimonio bibliográfico|patrimonio cultural|repositorio patrimonial
+keyword,fondo antiguo,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,patrimonio bibliográfico|patrimonio cultural|patrimonio digital|acceso al patrimonio
+keyword,patrimonio bibliográfico,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,patrimonio cultural|patrimonio digital|repositorio patrimonial|descripción de colecciones
+keyword,patrimonio cultural,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,patrimonio digital|repositorio patrimonial|acceso al patrimonio|documento histórico
+keyword,patrimonio digital,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,repositorio patrimonial|acceso al patrimonio|descripción de colecciones|archivo comunitario
+keyword,repositorio patrimonial,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,acceso al patrimonio|descripción de colecciones|documento histórico|memoria local
+keyword,acceso al patrimonio,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,descripción de colecciones|documento histórico|archivo comunitario|gestión de riesgos
+keyword,descripción de colecciones,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,documento histórico|archivo comunitario|memoria local|plan de preservación
+keyword,documento histórico,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,archivo comunitario|memoria local|gestión de riesgos|patrimonio documental
+keyword,archivo comunitario,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,memoria local|gestión de riesgos|plan de preservación|memoria colectiva
+keyword,memoria local,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,gestión de riesgos|plan de preservación|patrimonio documental|memoria institucional
+keyword,gestión de riesgos,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,plan de preservación|patrimonio documental|memoria colectiva|preservación documental
+keyword,plan de preservación,memoria|conservación|colección|patrimonio,1.0,patrimonio y preservación,,patrimonio documental|memoria colectiva|memoria institucional|conservación preventiva
+keyword,proceso de enseñanza-aprendizaje,enseñanza|aprendizaje|currículo|evaluación,1.2,educación y aprendizaje,,aprendizaje significativo|aprendizaje autónomo|aprendizaje colaborativo|educación continua
+keyword,aprendizaje significativo,enseñanza|aprendizaje|currículo|evaluación,1.2,educación y aprendizaje,,aprendizaje autónomo|aprendizaje colaborativo|educación superior|formación académica
+keyword,aprendizaje autónomo,enseñanza|aprendizaje|currículo|evaluación,1.2,educación y aprendizaje,,aprendizaje colaborativo|educación superior|educación continua|diseño curricular
+keyword,aprendizaje colaborativo,enseñanza|aprendizaje|currículo|evaluación,1.2,educación y aprendizaje,,educación superior|educación continua|formación académica|competencia transversal
+keyword,educación superior,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,educación continua|formación académica|diseño curricular|resultado de aprendizaje
+keyword,educación continua,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,formación académica|diseño curricular|competencia transversal|evaluación formativa
+keyword,formación académica,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,diseño curricular|competencia transversal|resultado de aprendizaje|evaluación sumativa
+keyword,diseño curricular,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,competencia transversal|resultado de aprendizaje|evaluación formativa|retroalimentación
+keyword,competencia transversal,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,resultado de aprendizaje|evaluación formativa|evaluación sumativa|estrategia didáctica
+keyword,resultado de aprendizaje,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,evaluación formativa|evaluación sumativa|retroalimentación|recurso de aprendizaje
+keyword,evaluación formativa,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,evaluación sumativa|retroalimentación|estrategia didáctica|entorno virtual de aprendizaje
+keyword,evaluación sumativa,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,retroalimentación|estrategia didáctica|recurso de aprendizaje|inclusión educativa
+keyword,retroalimentación,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,estrategia didáctica|recurso de aprendizaje|entorno virtual de aprendizaje|mediación pedagógica
+keyword,estrategia didáctica,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,recurso de aprendizaje|entorno virtual de aprendizaje|inclusión educativa|innovación educativa
+keyword,recurso de aprendizaje,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,entorno virtual de aprendizaje|inclusión educativa|mediación pedagógica|desarrollo de competencias
+keyword,entorno virtual de aprendizaje,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,inclusión educativa|mediación pedagógica|innovación educativa|proceso de enseñanza-aprendizaje
+keyword,inclusión educativa,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,mediación pedagógica|innovación educativa|desarrollo de competencias|aprendizaje significativo
+keyword,mediación pedagógica,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,innovación educativa|desarrollo de competencias|proceso de enseñanza-aprendizaje|aprendizaje autónomo
+keyword,innovación educativa,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,desarrollo de competencias|proceso de enseñanza-aprendizaje|aprendizaje significativo|aprendizaje colaborativo
+keyword,desarrollo de competencias,enseñanza|aprendizaje|currículo|evaluación,1.0,educación y aprendizaje,,proceso de enseñanza-aprendizaje|aprendizaje significativo|aprendizaje autónomo|educación superior
+keyword,ciencias sociales,sociedad|cultura|institución|comunidad,1.2,ciencias sociales,,fenómeno social|estructura social|práctica cultural|identidad colectiva
+keyword,fenómeno social,sociedad|cultura|institución|comunidad,1.2,ciencias sociales,,estructura social|práctica cultural|representación social|participación ciudadana
+keyword,estructura social,sociedad|cultura|institución|comunidad,1.2,ciencias sociales,,práctica cultural|representación social|identidad colectiva|inclusión social
+keyword,práctica cultural,sociedad|cultura|institución|comunidad,1.2,ciencias sociales,,representación social|identidad colectiva|participación ciudadana|desigualdad social
+keyword,representación social,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,identidad colectiva|participación ciudadana|inclusión social|brecha digital
+keyword,identidad colectiva,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,participación ciudadana|inclusión social|desigualdad social|política pública
+keyword,participación ciudadana,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,inclusión social|desigualdad social|brecha digital|institución social
+keyword,inclusión social,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,desigualdad social|brecha digital|política pública|actor social
+keyword,desigualdad social,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,brecha digital|política pública|institución social|contexto sociocultural
+keyword,brecha digital,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,política pública|institución social|actor social|territorio
+keyword,política pública,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,institución social|actor social|contexto sociocultural|comunidad
+keyword,institución social,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,actor social|contexto sociocultural|territorio|capital cultural
+keyword,actor social,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,contexto sociocultural|territorio|comunidad|transformación social
+keyword,contexto sociocultural,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,territorio|comunidad|capital cultural|derechos culturales
+keyword,territorio,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,comunidad|capital cultural|transformación social|acceso a la cultura
+keyword,comunidad,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,capital cultural|transformación social|derechos culturales|ciencias sociales
+keyword,capital cultural,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,transformación social|derechos culturales|acceso a la cultura|fenómeno social
+keyword,transformación social,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,derechos culturales|acceso a la cultura|ciencias sociales|estructura social
+keyword,derechos culturales,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,acceso a la cultura|ciencias sociales|fenómeno social|práctica cultural
+keyword,acceso a la cultura,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,ciencias sociales|fenómeno social|estructura social|representación social
