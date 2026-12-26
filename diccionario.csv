@@ -1738,3 +1738,53 @@ keyword,capital cultural,sociedad|cultura|institución|comunidad,1.0,ciencias so
 keyword,transformación social,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,derechos culturales|acceso a la cultura|ciencias sociales|estructura social
 keyword,derechos culturales,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,acceso a la cultura|ciencias sociales|fenómeno social|práctica cultural
 keyword,acceso a la cultura,sociedad|cultura|institución|comunidad,1.0,ciencias sociales,,ciencias sociales|fenómeno social|estructura social|representación social
+verb,delimitar,delimito|delimitas|delimita|delimitamos|delimitan|delimitó|delimitaron|delimitado|delimitando,1.6,Delimitación y formulación,acotar|circunscribir,definir|precisar|definir|formular
+verb,formular,formulo|formulas|formula|formulamos|formulan|formuló|formularon|formulado|formulando,1.6,Delimitación y formulación,plantear|enunciar,proponer|redactar|proponer|definir
+verb,definir,defino|defines|define|definimos|definen|definió|definieron|definido|definiendo,1.6,Delimitación y formulación,conceptualizar|precisar,delimitar|caracterizar|delimitar|conceptualizar
+verb,precisar,preciso|precisas|precisa|precisamos|precisan|precisó|precisaron|precisado|precisando,1.6,Delimitación y formulación,especificar|aclarar,delimitar|detallar|definir|describir
+verb,conceptualizar,conceptualizo|conceptualizas|conceptualiza|conceptualizamos|conceptualizan|conceptualizó|conceptualizaron|conceptualizado|conceptualizando,1.6,Delimitación y formulación,teorizar|abstraer,definir|fundamentar|definir|fundamentar
+verb,operacionalizar,operacionalizo|operacionalizas|operacionaliza|operacionalizamos|operacionalizan|operacionalizó|operacionalizaron|operacionalizado|operacionalizando,1.6,Metodología y diseño,instrumentalizar|traducir en variables,medir|definir|medir|cuantificar
+verb,categorizar,categorizo|categorizas|categoriza|categorizamos|categorizan|categorizó|categorizaron|categorizado|categorizando,1.6,Organización y clasificación,agrupar|tipificar,clasificar|codificar|clasificar|codificar
+verb,clasificar,clasifico|clasificas|clasifica|clasificamos|clasifican|clasificó|clasificaron|clasificado|clasificando,1.6,Organización y clasificación,ordenar|agrupar,categorizar|jerarquizar|categorizar|organizar
+verb,organizar,organizo|organizas|organiza|organizamos|organizan|organizó|organizaron|organizado|organizando,1.6,Organización y clasificación,ordenar|disponer,estructurar|sistematizar|clasificar|estructurar
+verb,sistematizar,sistematizo|sistematizas|sistematiza|sistematizamos|sistematizan|sistematizó|sistematizaron|sistematizado|sistematizando,1.6,Organización y clasificación,ordenar|estructurar,organizar|integrar|organizar|sintetizar
+verb,estructurar,estructuro|estructuras|estructura|estructuramos|estructuran|estructuró|estructuraron|estructurado|estructurando,1.6,Organización y clasificación,organizar|configurar,ordenar|disponer|organizar|articular
+verb,codificar,codifico|codificas|codifica|codificamos|codifican|codificó|codificaron|codificado|codificando,1.6,Metodología y análisis,indexar|asignar códigos,categorizar|registrar|categorizar|analizar
+verb,cuantificar,cuantifico|cuantificas|cuantifica|cuantificamos|cuantifican|cuantificó|cuantificaron|cuantificado|cuantificando,1.6,Medición y análisis,contabilizar|medir,calcular|estimar|medir|calcular
+verb,medir,mido|mides|mide|medimos|miden|midió|midieron|medido|midiendo,1.6,Medición y análisis,cuantificar|dimensionar,calcular|estimar|cuantificar|evaluar
+verb,calcular,calculo|calculas|calcula|calculamos|calculan|calculó|calcularon|calculado|calculando,1.6,Medición y análisis,computar|determinar,cuantificar|estimar|medir|cuantificar
+verb,verificar,verifico|verificas|verifica|verificamos|verifican|verificó|verificaron|verificado|verificando,1.6,Validación y evidencia,comprobar|constatar,validar|corroborar|validar|corroborar
+verb,validar,valido|validas|valida|validamos|validan|validó|validaron|validado|validando,1.6,Validación y evidencia,certificar|verificar,comprobar|acreditar|verificar|corroborar
+verb,corroborar,corroboro|corroboras|corrobora|corroboramos|corroboran|corroboró|corroboraron|corroborado|corroborando,1.6,Validación y evidencia,confirmar|ratificar,verificar|validar|demostrar|comprobar
+verb,refutar,refuto|refutas|refuta|refutamos|refutan|refutó|refutaron|refutado|refutando,1.6,Argumentación y crítica,rebatir|contradecir,cuestionar|impugnar|argumentar|contrastar
+verb,argumentar,argumento|argumentas|argumenta|argumentamos|argumentan|argumentó|argumentaron|argumentado|argumentando,1.6,Argumentación y crítica,razonar|alegar,fundamentar|justificar|fundamentar|demostrar
+verb,justificar,justifico|justificas|justifica|justificamos|justifican|justificó|justificaron|justificado|justificando,1.6,Argumentación y crítica,fundamentar|motivar,argumentar|sustentar|fundamentar|demostrar
+verb,fundamentar,fundamento|fundamentas|fundamenta|fundamentamos|fundamentan|fundamentó|fundamentaron|fundamentado|fundamentando,1.6,Argumentación y crítica,sustentar|respaldar,justificar|argumentar|justificar|demostrar
+verb,interpretar,interpreto|interpretas|interpreta|interpretamos|interpretan|interpretó|interpretaron|interpretado|interpretando,1.6,Interpretación y síntesis,dilucidar|esclarecer,analizar|explicar|analizar|inferir
+verb,inferir,infiero|infieres|infiere|inferimos|infieren|infirió|infirieron|inferido|infiriendo,1.6,Interpretación y síntesis,deducir|concluir,inducir|interpretar|deducir|interpretar
+verb,deducir,deduzco|deduces|deduce|deducimos|deducen|dedujo|dedujeron|deducido|deduciendo,1.6,Interpretación y síntesis,inferir|derivar,concluir|desprender|inferir|argumentar
+verb,inducir,induzco|induces|induce|inducimos|inducen|indujo|indujeron|inducido|induciendo,1.6,Interpretación y síntesis,generalizar|derivar,inferir|extrapolar|inferir|interpretar
+verb,sintetizar,sintetizo|sintetizas|sintetiza|sintetizamos|sintetizan|sintetizó|sintetizaron|sintetizado|sintetizando,1.6,Interpretación y síntesis,resumir|compendiar,integrar|recapitular|integrar|concluir
+verb,integrar,integro|integras|integra|integramos|integran|integró|integraron|integrado|integrando,1.6,Interpretación y síntesis,incorporar|articular,combinar|reunir|articular|sintetizar
+verb,articular,articulo|articulas|articula|articulamos|articulan|articuló|articularon|articulado|articulando,1.6,Relación y contextualización,vincular|ensamblar,integrar|conectar|relacionar|integrar
+verb,contextualizar,contextualizo|contextualizas|contextualiza|contextualizamos|contextualizan|contextualizó|contextualizaron|contextualizado|contextualizando,1.6,Relación y contextualización,situar|enmarcar,ubicar|interpretar|interpretar|describir
+verb,problematizar,problematizo|problematizas|problematiza|problematizamos|problematizan|problematizó|problematizaron|problematizado|problematizando,1.6,Análisis crítico,cuestionar|interrogar,examinar|debatir|examinar|argumentar
+verb,examinar,examino|examinas|examina|examinamos|examinan|examinó|examinaron|examinado|examinando,1.6,Análisis e interpretación,inspeccionar|revisar,analizar|estudiar|analizar|investigar
+verb,indagar,indago|indagas|indaga|indagamos|indagan|indagó|indagaron|indagado|indagando,1.6,Investigación y exploración,averiguar|inquirir,explorar|investigar|explorar|investigar
+verb,explorar,exploro|exploras|explora|exploramos|exploran|exploró|exploraron|explorado|explorando,1.6,Investigación y exploración,sondear|indagar,investigar|examinar|indagar|investigar
+verb,investigar,investigo|investigas|investiga|investigamos|investigan|investigó|investigaron|investigado|investigando,1.6,Investigación y exploración,indagar|estudiar,examinar|explorar|indagar|examinar
+verb,rastrear,rastreo|rastreas|rastrea|rastreamos|rastrean|rastreó|rastrearon|rastreado|rastreando,1.6,Investigación y exploración,seguir|localizar,buscar|detectar|identificar|recopilar
+verb,recopilar,recopilo|recopilas|recopila|recopilamos|recopilan|recopiló|recopilaron|recopilado|recopilando,1.6,Recolección y selección,reunir|compilar,recolectar|registrar|recolectar|seleccionar
+verb,recolectar,recolecto|recolectas|recolecta|recolectamos|recolectan|recolectó|recolectaron|recolectado|recolectando,1.6,Recolección y selección,recabar|captar,recopilar|obtener|recopilar|registrar
+verb,seleccionar,selecciono|seleccionas|selecciona|seleccionamos|seleccionan|seleccionó|seleccionaron|seleccionado|seleccionando,1.6,Recolección y selección,escoger|elegir,filtrar|priorizar|priorizar|clasificar
+verb,muestrear,muestreo|muestreas|muestrea|muestreamos|muestrean|muestreó|muestrearon|muestreado|muestreando,1.6,Metodología y diseño,tomar una muestra|seleccionar casos,seleccionar|representar|seleccionar|medir
+verb,procesar,proceso|procesas|procesa|procesamos|procesan|procesó|procesaron|procesado|procesando,1.6,Tratamiento y análisis de datos,tratar|transformar,depurar|analizar|depurar|analizar
+verb,depurar,depuro|depuras|depura|depuramos|depuran|depuró|depuraron|depurado|depurando,1.6,Tratamiento y análisis de datos,limpiar|filtrar,corregir|refinar|procesar|validar
+verb,modelar,modelo|modelas|modela|modelamos|modelan|modeló|modelaron|modelado|modelando,1.6,Modelización y predicción,representar|simular,formalizar|estructurar|predecir|analizar
+verb,predecir,predigo|predices|predice|predecimos|predicen|predijo|predijeron|predicho|prediciendo,1.6,Modelización y predicción,pronosticar|anticipar,estimar|proyectar|modelar|estimar
+verb,proyectar,proyecto|proyectas|proyecta|proyectamos|proyectan|proyectó|proyectaron|proyectado|proyectando,1.6,Modelización y predicción,prever|planificar,anticipar|estimar|predecir|planificar
+verb,recomendar,recomiendo|recomiendas|recomienda|recomendamos|recomiendan|recomendó|recomendaron|recomendado|recomendando,1.6,Propuesta y conclusión,aconsejar|sugerir,proponer|prescribir|proponer|justificar
+verb,concluir,concluyo|concluyes|concluye|concluimos|concluyen|concluyó|concluyeron|concluido|concluyendo,1.6,Propuesta y conclusión,deducir|determinar,inferir|finalizar|sintetizar|inferir
+verb,discriminar,discrimino|discriminas|discrimina|discriminamos|discriminan|discriminó|discriminaron|discriminado|discriminando,1.6,Análisis y diferenciación,distinguir|diferenciar,separar|discernir|comparar|clasificar
+verb,jerarquizar,jerarquizo|jerarquizas|jerarquiza|jerarquizamos|jerarquizan|jerarquizó|jerarquizaron|jerarquizado|jerarquizando,1.6,Organización y clasificación,ordenar|priorizar,clasificar|graduar|clasificar|priorizar
+verb,priorizar,priorizo|priorizas|prioriza|priorizamos|priorizan|priorizó|priorizaron|priorizado|priorizando,1.6,Selección y evaluación,jerarquizar|anteponer,seleccionar|preferir|seleccionar|evaluar
